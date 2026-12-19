@@ -1,0 +1,13 @@
+{
+  "name": "edu-webapp10",
+  "version": "1.0.0",
+  "private": true,
+  "description": "교육 웹앱10 single-file app served for Railway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
